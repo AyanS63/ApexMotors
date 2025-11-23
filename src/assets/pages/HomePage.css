@@ -1,0 +1,78 @@
+.featured-section {
+    padding: 4rem 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.featured-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 2.5rem;
+}
+
+.featured-bike-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.view-all-cta {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.btn-view-all {
+    display: inline-block;
+    background-color: transparent;
+    border: 2px solid #ff3333;
+    color: #ff3333;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-view-all:hover {
+    background-color: #ff3333;
+    color: #fff;
+}
+
+.promo-section {
+    background-color: #1a1a1a;
+    padding: 3rem 5%;
+    text-align: center;
+    border-top: 1px solid #ff333350;
+}
+
+.promo-section h3 {
+    font-size: 1.8rem;
+    color: #ff3333;
+    margin-bottom: 1.5rem;
+}
+
+.promo-section ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.promo-section li {
+    font-size: 1.1rem;
+    color: #ddd;
+    position: relative;
+    padding-left: 20px;
+}
+
+.promo-section li::before {
+    content: "✓";
+    color: #ff3333;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}

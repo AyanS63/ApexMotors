@@ -1,0 +1,196 @@
+.bike-details-page {
+    padding: 3rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.btn-back-nav {
+    background: none;
+    border: none;
+    color: #ff3333; 
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 2rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.btn-back-nav:hover {
+    color: #cc0000;
+}
+
+.bike-header-info {
+    border-bottom: 2px solid #333;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.bike-name {
+    font-size: 2.5rem;
+    margin: 0;
+    color: #fff;
+}
+
+.price-tag {
+    font-size: 1.8rem;
+    color: #ff3333;
+    font-weight: bold;
+    margin: 0.5rem 0 0;
+}
+
+.bike-content-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr; 
+    gap: 3rem;
+    align-items: start;
+}
+
+.image-container img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.details-container h2 {
+    font-size: 1.8rem;
+    color: #ff3333;
+    margin-top: 0;
+    border-bottom: 1px solid #444;
+    padding-bottom: 0.5rem;
+}
+
+.bike-description {
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+
+.spec-list-grid h3 {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.spec-list-grid ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2rem;
+}
+
+.spec-list-grid li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dotted #444;
+    display: flex;
+    justify-content: space-between;
+}
+
+.spec-list-grid li span {
+    font-weight: bold;
+    color: #ff3333;
+}
+
+.color-options h3 {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.color-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.color-chip {
+    background-color: #2a2a2a;
+    color: #fff;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid #ff3333;
+}
+
+.btn-inquire {
+    width: 100%;
+    background-color: #ff3333;
+    color: white;
+    border: none;
+    padding: 1.2rem;
+    margin-top: 2rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-inquire:hover {
+    background-color: #cc0000;
+}
+
+.bike-not-found {
+    text-align: center;
+    padding: 5rem 0;
+    color: #fff;
+}
+.bike-not-found h1 {
+    color: #ff3333;
+}
+
+
+@media (max-width: 992px) {
+    
+    .bike-details-page {
+        padding: 2rem 3%; 
+    }
+
+    
+    .bike-content-layout {
+        grid-template-columns: 1fr; 
+        gap: 2rem;
+    }
+
+    .image-container img {
+
+        max-height: 500px;
+        object-fit: cover;
+    }
+
+    .bike-name {
+        font-size: 2rem; 
+    }
+}
+
+
+@media (max-width: 576px) {
+    
+    .bike-details-page {
+        padding: 1.5rem 3%;
+    }
+
+    .bike-header-info {
+        margin-bottom: 1.5rem;
+    }
+
+    .bike-name {
+        font-size: 1.8rem; 
+    }
+
+    .price-tag {
+        font-size: 1.4rem; 
+    }
+
+    .btn-back-nav {
+        margin-bottom: 1rem;
+    }
+    
+    .spec-list-grid li {
+        padding: 0.4rem 0;
+        font-size: 0.9rem;
+    }
+    
+    .btn-inquire {
+        padding: 1rem;
+        font-size: 1.1rem;
+    }
+}
